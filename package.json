@@ -1,0 +1,12 @@
+{
+  "name": "campus-notification-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Campus Notification System monorepo with API design, backend skeleton, and React frontend.",
+  "scripts": {
+    "backend:dev": "npm --prefix backend run dev",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "backend:start": "npm --prefix backend start",
+    "frontend:build": "npm --prefix frontend run build"
+  }
+}
